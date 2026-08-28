@@ -163,9 +163,3 @@ The same values are also written inline in each `.c` file so every version
 builds standalone. Nineteen digits per tap are stored, of which about nine
 survive quantization to Q1.31, so the extra digits describe differences no
 32-bit format can represent.
-
-## The report
-
-Written in LaTeX and kept on Overleaf, so it is not in this repository. The
-plots in it read the `.dat` files produced by the scripts above, so those need
-regenerating and uploading if the coefficients or measurements change.
