@@ -1,0 +1,30 @@
+# LaTeX build artifacts
+# The report source lives in Documentation/. Everything below is regenerated
+# by latexmk on each build and should never be committed or appear at the
+# repository root.
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+
+# pdflatex fallback output, produced when a build is started from the wrong
+# working directory
+texput.*
+
+# Compiled C binaries
+FIR_float_baseline
+FIR_Fixedpoint_baseline
+IIR_float_baseline
+IIR_Fixedpoint_baseline
+FilterSlidesExample
+*.o
